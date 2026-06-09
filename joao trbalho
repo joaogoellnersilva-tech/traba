@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Agrinho 2026</h1>
+        <p>Inovação, Tecnologia e Sustentabilidade no Campo</p>
+    </header>
+
+    <main>
+        <section class="conteudo">
+            <h2>Sobre o Nosso Projeto</h2>
+            <p>Este site foi desenvolvido para o Concurso Agrinho 2026. Nosso objetivo é apresentar soluções tecnológicas voltadas para a agricultura consciente e preservação do meio ambiente.</p>
+            
+            <button onclick="mostrarMensagem()">Clique para saber mais</button>
+            <p id="mensagem-secreta" style="display:none; margin-top: 15px; font-weight: bold; color: #2ecc71;">
+                💡 A tecnologia aliada ao campo garante o futuro do nosso planeta!
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido para o Concurso Agrinho</p>
+    </footer>
+
+    <script>
+        function mostrarMensagem() {
+            var msg = document.getElementById("mensagem-secreta");
+            if (msg.style.display === "none") {
+                msg.style.display = "block";
+            } else {
+                msg.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
